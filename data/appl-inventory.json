@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:53:22.430Z",
+  "updatedAt": "2026-12-05T23:53:32.122Z",
   "sheetName": "P4 26 FINAL",
   "targetSPP": 3.5,
   "targetDC": 4.5,
@@ -54,7 +54,7 @@
       "monthlyUsage": 720,
       "backOrder": 0,
       "stockBalance": 1920,
-      "toOrder": 240,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -93,7 +93,7 @@
       "monthlyUsage": 65000,
       "backOrder": 0,
       "stockBalance": 80000,
-      "toOrder": 115000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -106,7 +106,7 @@
       "monthlyUsage": 32000,
       "backOrder": 0,
       "stockBalance": 13500,
-      "toOrder": 81000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -119,7 +119,7 @@
       "monthlyUsage": 450,
       "backOrder": 0,
       "stockBalance": 1200,
-      "toOrder": 300,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -145,7 +145,7 @@
       "monthlyUsage": 210,
       "backOrder": 0,
       "stockBalance": 560,
-      "toOrder": 280,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -158,7 +158,7 @@
       "monthlyUsage": 7000,
       "backOrder": 0,
       "stockBalance": 10000,
-      "toOrder": 12000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -171,7 +171,7 @@
       "monthlyUsage": 350,
       "backOrder": 0,
       "stockBalance": 900,
-      "toOrder": 500,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -197,7 +197,7 @@
       "monthlyUsage": 120,
       "backOrder": 0,
       "stockBalance": 300,
-      "toOrder": 100,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -223,7 +223,7 @@
       "monthlyUsage": 7000,
       "backOrder": 0,
       "stockBalance": 13800,
-      "toOrder": 7200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -236,7 +236,7 @@
       "monthlyUsage": 12960,
       "backOrder": 0,
       "stockBalance": 32160,
-      "toOrder": 13520,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -249,7 +249,7 @@
       "monthlyUsage": 1600,
       "backOrder": 0,
       "stockBalance": 5600,
-      "toOrder": 1000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -262,7 +262,7 @@
       "monthlyUsage": 500,
       "backOrder": 0,
       "stockBalance": 1500,
-      "toOrder": 200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -275,7 +275,7 @@
       "monthlyUsage": 2500,
       "backOrder": 0,
       "stockBalance": 6000,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -288,7 +288,7 @@
       "monthlyUsage": 75,
       "backOrder": 0,
       "stockBalance": 150,
-      "toOrder": 75,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -301,7 +301,7 @@
       "monthlyUsage": 20,
       "backOrder": 0,
       "stockBalance": 60,
-      "toOrder": 30,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -327,7 +327,7 @@
       "monthlyUsage": 6000,
       "backOrder": 0,
       "stockBalance": 12000,
-      "toOrder": 9000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -340,7 +340,7 @@
       "monthlyUsage": 5000,
       "backOrder": 0,
       "stockBalance": 11000,
-      "toOrder": 5000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -379,7 +379,7 @@
       "monthlyUsage": 4000,
       "backOrder": 0,
       "stockBalance": 12000,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -392,7 +392,7 @@
       "monthlyUsage": 5400,
       "backOrder": 0,
       "stockBalance": 9000,
-      "toOrder": 18000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -405,7 +405,7 @@
       "monthlyUsage": 15000,
       "backOrder": 0,
       "stockBalance": 42000,
-      "toOrder": 6000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -418,7 +418,7 @@
       "monthlyUsage": 600,
       "backOrder": 0,
       "stockBalance": 1000,
-      "toOrder": 800,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -444,7 +444,7 @@
       "monthlyUsage": 2600,
       "backOrder": 0,
       "stockBalance": 6000,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -457,7 +457,7 @@
       "monthlyUsage": 2,
       "backOrder": 0,
       "stockBalance": 5,
-      "toOrder": 2,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -522,7 +522,7 @@
       "monthlyUsage": 150000,
       "backOrder": 0,
       "stockBalance": 150000,
-      "toOrder": 270000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -548,7 +548,7 @@
       "monthlyUsage": 20,
       "backOrder": 0,
       "stockBalance": 50,
-      "toOrder": 30,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -561,7 +561,7 @@
       "monthlyUsage": 1350,
       "backOrder": 0,
       "stockBalance": 4800,
-      "toOrder": 1500,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -587,7 +587,7 @@
       "monthlyUsage": 15000,
       "backOrder": 0,
       "stockBalance": 39000,
-      "toOrder": 13500,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -600,7 +600,7 @@
       "monthlyUsage": 900,
       "backOrder": 0,
       "stockBalance": 1350,
-      "toOrder": 1800,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -613,7 +613,7 @@
       "monthlyUsage": 500,
       "backOrder": 0,
       "stockBalance": 1000,
-      "toOrder": 500,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -639,7 +639,7 @@
       "monthlyUsage": 2000,
       "backOrder": 0,
       "stockBalance": 5000,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -678,7 +678,7 @@
       "monthlyUsage": 3000,
       "backOrder": 0,
       "stockBalance": 9000,
-      "toOrder": 1000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -691,7 +691,7 @@
       "monthlyUsage": 300,
       "backOrder": 0,
       "stockBalance": 900,
-      "toOrder": 400,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -704,7 +704,7 @@
       "monthlyUsage": 20,
       "backOrder": 0,
       "stockBalance": 30,
-      "toOrder": 30,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -730,7 +730,7 @@
       "monthlyUsage": 80,
       "backOrder": 0,
       "stockBalance": 100,
-      "toOrder": 200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -756,7 +756,7 @@
       "monthlyUsage": 230000,
       "backOrder": 0,
       "stockBalance": 220000,
-      "toOrder": 300000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -808,7 +808,7 @@
       "monthlyUsage": 600,
       "backOrder": 0,
       "stockBalance": 700,
-      "toOrder": 1000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -834,7 +834,7 @@
       "monthlyUsage": 3500,
       "backOrder": 0,
       "stockBalance": 9800,
-      "toOrder": 1680,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -847,7 +847,7 @@
       "monthlyUsage": 12000,
       "backOrder": 0,
       "stockBalance": 26000,
-      "toOrder": 10000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -873,7 +873,7 @@
       "monthlyUsage": 43200,
       "backOrder": 0,
       "stockBalance": 120960,
-      "toOrder": 12960,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -925,7 +925,7 @@
       "monthlyUsage": 6000,
       "backOrder": 0,
       "stockBalance": 10800,
-      "toOrder": 6000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -938,7 +938,7 @@
       "monthlyUsage": 4000,
       "backOrder": 0,
       "stockBalance": 11000,
-      "toOrder": 3000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -951,7 +951,7 @@
       "monthlyUsage": 4000,
       "backOrder": 0,
       "stockBalance": 12000,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -964,7 +964,7 @@
       "monthlyUsage": 1500,
       "backOrder": 0,
       "stockBalance": 5000,
-      "toOrder": 1000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -990,7 +990,7 @@
       "monthlyUsage": 1000,
       "backOrder": 0,
       "stockBalance": 1500,
-      "toOrder": 2000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1016,7 +1016,7 @@
       "monthlyUsage": 600,
       "backOrder": 0,
       "stockBalance": 1000,
-      "toOrder": 1000,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1029,7 +1029,7 @@
       "monthlyUsage": 4000,
       "backOrder": 0,
       "stockBalance": 9740,
-      "toOrder": 4200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1042,7 +1042,7 @@
       "monthlyUsage": 200,
       "backOrder": 0,
       "stockBalance": 400,
-      "toOrder": 200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1055,7 +1055,7 @@
       "monthlyUsage": 100,
       "backOrder": 0,
       "stockBalance": 300,
-      "toOrder": 100,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1068,7 +1068,7 @@
       "monthlyUsage": 150,
       "backOrder": 0,
       "stockBalance": 600,
-      "toOrder": 100,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1081,7 +1081,7 @@
       "monthlyUsage": 48000,
       "backOrder": 0,
       "stockBalance": 64800,
-      "toOrder": 64800,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1094,7 +1094,7 @@
       "monthlyUsage": 50,
       "backOrder": 0,
       "stockBalance": 90,
-      "toOrder": 50,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1107,7 +1107,7 @@
       "monthlyUsage": 3500,
       "backOrder": 0,
       "stockBalance": 9000,
-      "toOrder": 1500,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1146,7 +1146,7 @@
       "monthlyUsage": 1500,
       "backOrder": 0,
       "stockBalance": 1020,
-      "toOrder": 1200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1159,7 +1159,7 @@
       "monthlyUsage": 1800,
       "backOrder": 0,
       "stockBalance": 330,
-      "toOrder": 1200,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1185,7 +1185,7 @@
       "monthlyUsage": 34650,
       "backOrder": 0,
       "stockBalance": 83160,
-      "toOrder": 34650,
+      "toOrder": 0,
       "note": ""
     },
     {
@@ -1198,7 +1198,7 @@
       "monthlyUsage": 240,
       "backOrder": 0,
       "stockBalance": 480,
-      "toOrder": 480,
+      "toOrder": 0,
       "note": ""
     }
   ]
