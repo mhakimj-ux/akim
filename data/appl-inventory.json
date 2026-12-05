@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:53:32.122Z",
+  "updatedAt": "2026-12-05T23:57:29.319Z",
   "sheetName": "P4 26 FINAL",
   "targetSPP": 3.5,
   "targetDC": 4.5,
@@ -15,7 +15,7 @@
       "monthlyUsage": 6000,
       "backOrder": 0,
       "stockBalance": 21000,
-      "toOrder": 0,
+      "toOrder": 100,
       "note": ""
     },
     {
